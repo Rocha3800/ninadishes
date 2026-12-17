@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ninadishes.com</title>
+<style>html,body{margin:0;background:#fff}</style>
+<script id="maria-links" type="application/json">{"homemade-spanish-rice":"https://ninadishes.com/homemade-spanish-rice/","loaded-twice-baked-potato-casserole":"https://ninadishes.com/loaded-twice-baked-potato-casserole/","creamy-cheesy-chicken-broccoli-orzo-bake":"https://ninadishes.com/creamy-cheesy-chicken-broccoli-orzo-bake/","crock-pot-chili-dog-casserole":"https://ninadishes.com/crock-pot-chili-dog-casserole/","low-calorie-cheeseburger-quesadilla":"https://ninadishes.com/low-calorie-cheeseburger-quesadilla/","creamy-cajun-chicken-pasta-skillet":"https://ninadishes.com/creamy-cajun-chicken-pasta-skillet/","cheesy-baked-mexican-lasagna-casserole":"https://ninadishes.com/cheesy-baked-mexican-lasagna-casserole/","garlic-butter-sauteed-green-beans-and-mushrooms":"https://ninadishes.com/garlic-butter-sauteed-green-beans-and-mushrooms/","healthy-ground-turkey-lettuce-wrap-bowls":"https://ninadishes.com/healthy-ground-turkey-lettuce-wrap-bowls/","slow-cooker-bbq-pulled-beef":"https://ninadishes.com/slow-cooker-bbq-pulled-beef/","one-pan-cheesy-tex-mex-john-wayne-casserole":"https://ninadishes.com/one-pan-cheesy-tex-mex-john-wayne-casserole/","honey-garlic-chicken-and-rice":"https://ninadishes.com/honey-garlic-chicken-and-rice/","miso-glazed-sweet-potato-buddha-bowl":"https://ninadishes.com/miso-glazed-sweet-potato-buddha-bowl/","cheater-chicken-pot-pie-casserole":"https://ninadishes.com/cheater-chicken-pot-pie-casserole/","crispy-and-flaky-air-fryer-cod":"https://ninadishes.com/crispy-and-flaky-air-fryer-cod/","sheet-pan-tex-mex-quesadillas":"https://ninadishes.com/sheet-pan-tex-mex-quesadillas/","spicy-salmon-rice-bowls":"https://ninadishes.com/spicy-salmon-rice-bowls/","easy-maple-glazed-carrots":"https://ninadishes.com/easy-maple-glazed-carrots/","shrimp-and-grits":"https://ninadishes.com/shrimp-and-grits/","healthy-high-protein-cottage-cheese-baked-ziti":"https://ninadishes.com/healthy-high-protein-cottage-cheese-baked-ziti/","saucy-herb-and-garlic-chicken-skillet-with-mashed-potatoes":"https://ninadishes.com/saucy-herb-and-garlic-chicken-skillet-with-mashed-potatoes/","oven-baked-dumplings-with-peanut-sauce":"https://ninadishes.com/oven-baked-dumplings-with-peanut-sauce/","crispy-parmesan-crusted-baked-salmon":"https://ninadishes.com/crispy-parmesan-crusted-baked-salmon/","homemade-crunch-wrap-supreme":"https://ninadishes.com/homemade-crunch-wrap-supreme/","crockpot-cowboy-beans-with-kielbasa":"https://ninadishes.com/crockpot-cowboy-beans-with-kielbasa/","creamy-roast-garlic-lemon-pasta-sauce":"https://ninadishes.com/creamy-roast-garlic-lemon-pasta-sauce/","tortellini-soup":"https://ninadishes.com/tortellini-soup/","grilled-chicken-with-mango-avocado":"https://ninadishes.com/grilled-chicken-with-mango-avocado/","pf-changs-mongolian-beef-copycat":"https://ninadishes.com/pf-changs-mongolian-beef-copycat/","cajun-shrimp-pie":"https://ninadishes.com/cajun-shrimp-pie/","crockpot-meatballs-gravy":"https://ninadishes.com/crockpot-meatballs-gravy/","mediterranean-diet-healthy-dinners-for-every-night":"https://ninadishes.com/mediterranean-diet-healthy-dinners-for-every-night/","copycat-longhorn-steakhouse-parmesan-crusted-chicken":"https://ninadishes.com/copycat-longhorn-steakhouse-parmesan-crusted-chicken/","best-homemade-kfc-gravy":"https://ninadishes.com/best-homemade-kfc-gravy/","char-siu-chicken":"https://ninadishes.com/char-siu-chicken/","delicious-bone-in-teriyaki-chicken-thighs":"https://ninadishes.com/delicious-bone-in-teriyaki-chicken-thighs/","irresistible-easy-baked-ziti-recipe":"https://ninadishes.com/irresistible-easy-baked-ziti-recipe/","classic-beef-stew":"https://ninadishes.com/classic-beef-stew/","hearty-slow-cooker-cowboy-beans":"https://ninadishes.com/hearty-slow-cooker-cowboy-beans/","rotisserie-chicken-pho":"https://ninadishes.com/rotisserie-chicken-pho/","one-pot-chicken-and-dumplings":"https://ninadishes.com/one-pot-chicken-and-dumplings/","ranch-garlic-parm-chicken-skewers":"https://ninadishes.com/ranch-garlic-parm-chicken-skewers/","irresistible-thai-drunken-noodles":"https://ninadishes.com/irresistible-thai-drunken-noodles/","easy-pizza-cottage-cheese-bake":"https://ninadishes.com/easy-pizza-cottage-cheese-bake/","rich-and-creamy-homemade-alfredo-sauce":"https://ninadishes.com/rich-and-creamy-homemade-alfredo-sauce/"}</script>
+<script>
+(function () {
+  var links = JSON.parse(document.getElementById("maria-links").textContent);
+  var parts = location.search.replace(/^\?/, "").split("&");
+  var slug = "";
+  try { slug = decodeURIComponent(parts.shift() || ""); } catch (e) {}
+  slug = slug.toLowerCase().replace(/\/+$/, "");
+  var to = links[slug];
+  if (!to) { document.title = "Page not found"; document.addEventListener("DOMContentLoaded", function () { document.body.textContent = "Page not found."; }); return; }
+  var extra = parts.filter(Boolean).join("&");
+  if (extra) {
+    var h = to.indexOf("#"), hash = h < 0 ? "" : to.slice(h), u = h < 0 ? to : to.slice(0, h);
+    to = u + (u.indexOf("?") < 0 ? "?" : "&") + extra + hash;
+  }
+  location.replace(to);
+})();
+</script>
+</head>
+<body>
+</body>
+</html>
